@@ -1,0 +1,203 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  /* Gradiente de azuis */
+  background: linear-gradient(135deg, #021b79, #0575e6);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Título centrado em cima */
+.cabecalho {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.cabecalho h1 {
+  color: #4fd1ff;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+}
+
+/* Galeria responsiva */
+main {
+  flex: 1;
+  padding: 1.5rem 5vw 2.5rem;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+/* Imagens */
+.item {
+  border-radius: 0.6rem;
+  overflow: hidden;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease, filter 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hover simples */
+.item:hover img {
+  transform: scale(1.04);
+  filter: saturate(1.15);
+  opacity: 0.95;
+}
+
+/* Ajustes mobile */
+@media (max-width: 600px) {
+  main {
+    padding-inline: 1rem;
+  }
+
+  .cabecalho h1 {
+    letter-spacing: 0.14em;
+  }
+}
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 260px; /* mesma altura das imagens */
+  gap: 1rem;
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* Ajustes para telas menores */
+@media (max-width: 900px) {
+  .galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}   
+@media (max-width: 600px) {
+  .galeria {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Efeito de zoom ao passar o mouse */
+.item:hover img {
+  transform: scale(1.1);
+}               
+
+/* Transição suave para o efeito de zoom */
+.item img {
+  transition: transform 0.4s ease;
+}
+
+/* Adiciona uma sombra sutil às imagens */
+.item {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Adiciona um efeito de brilho ao passar o mouse */
+.item:hover img {
+  filter: brightness(1.1);
+}
+/* Transição suave para o efeito de brilho */
+.item img {
+    transition: filter 0.4s ease;
+    }
+
+/* Adiciona um contorno ao redor da imagem ao passar o mouse */
+.item:hover {
+    border: 2px solid #4fd1ff;
+    }
+/* Transição suave para o contorno */
+.item {
+    transition: border 0.4s ease;
+    }
+/* Adiciona um efeito de desfoque ao fundo ao passar o mouse */
+.item:hover img {
+    filter: blur(0.5px);
+    }
+
+/* Transição suave para o efeito de desfoque */
+.item img {
+    transition: filter 0.4s ease;
+    }
+/* Adiciona uma leve rotação ao passar o mouse */
+.item:hover img {
+    transform: scale(1.04) rotate(2deg);
+    }
+/* Transição suave para a rotação */
+.item img {
+    transition: transform 0.4s ease;
+    }
+/* Adiciona um efeito de sombra mais intensa ao passar o mouse */
+.item:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    }
+/* Transição suave para a sombra */
+.item {
+    transition: box-shadow 0.4s ease;
+    }
+/* Adiciona um efeito de opacidade ao passar o mouse */
+.item:hover img {
+    opacity: 0.9;
+    }
+/* Transição suave para a opacidade */
+.item img {
+    transition: opacity 0.4s ease;
+    }
+/* Adiciona um efeito de escala ao passar o mouse */
+.item:hover img {
+    transform: scale(1.05);
+    }
+/* Transição suave para a escala */
+.item img {
+    transition: transform 0.4s ease;
+    }
+/* Adiciona um efeito de sombra interna ao passar o mouse */
+.item:hover {
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.3);
+    }
+/* Transição suave para a sombra interna */
+.item {
+    transition: box-shadow 0.4s ease;
+    }
+/* Adiciona um efeito de contraste ao passar o mouse */
+.item:hover img {
+    filter: contrast(1.2);
+    }
+/* Transição suave para o contraste */
+.item img {
+    transition: filter 0.4s ease;
+    }
+/* Adiciona um efeito de saturação ao passar o mouse */
+.item:hover img {
+    filter: saturate(1.2);
+    }
+/* Transição suave para a saturação */
+.item img {
+    transition: filter 0.4s ease;
+    }
+
+/* Adiciona um efeito de translação ao passar o mouse */
+.item:hover img {
+    transform: translateY(-5px);
+    }
+    
